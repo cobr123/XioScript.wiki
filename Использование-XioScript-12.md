@@ -4,7 +4,7 @@
 
 ## Базовое использование
 
-So how can I use it? Above a lot of pages of a lot of subdivisions, you will see drop-down menu's where you can choose what XS12 has to do on that page. For example, if you browse to the sale page of a production building, you will find a drop-down list with price functions. One of these functions is called "prime cost". If this function is selected, and you fire the "XioMaintenance"-button, the prices of that single subdivision will be set to prime cost. For further explanation of what each option does, check the [[описание функционала XS12|XS12 Functions Explained]].
+Так как этим пользоваться? Вверху, на странице подразделения, вы увидите выпадающие списки с настройкой действий, которые скрипт будет выполнять. Например, на странице сбыта на заводе, вы сможете выбрать способ установки цены. Один из вариантов называется "по себестоимости". Если его выбрать, и нажать кнопку "XioMaintenance", цены сбыта в этом подразделении будут установлены "по себестоимости". Для дальнейших объяснений работы остальных настроек прочтите [[описание функционала XS12|XS12 Functions Explained]].
 
 Using this "trick", you can bundle all your daily tasks with a single click on a button, and the best thing is: your browser will remember the options when you close your browser! This means that if you have no time to love your growing cash-tree today, you let your new handcrafted script take care of it! 
 
