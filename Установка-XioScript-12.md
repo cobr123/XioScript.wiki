@@ -6,7 +6,7 @@
 
 Для установки пользовательского скрипта (userscript), вам понадобится расширение (extention, add-on) для браузера. Браузеры работают по разному, поэтому для каждого нужно своё расширение.
 
-Для Firefox есть [[Greasemonkey|https://addons.mozilla.org/nl/firefox/addon/greasemonkey/]]. Установите расширение и перезапустите браузер.
+Для Firefox есть [[Greasemonkey|https://addons.mozilla.org/ru/firefox/addon/greasemonkey/]]. Установите расширение и перезапустите браузер.
 
 Для chrome есть [[Tampermonkey|https://tampermonkey.net/]]. 
 
