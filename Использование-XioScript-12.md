@@ -8,11 +8,11 @@
 
 Using this "trick", you can bundle all your daily tasks with a single click on a button, and the best thing is: your browser will remember the options when you close your browser! This means that if you have no time to love your growing cash-tree today, you let your new handcrafted script take care of it! 
 
-From XS 12.0.16 and onward, you can find FIRE!-buttons next to the options, executing only the options on that page. After the XioMaintenance function is finished, be sure to reload to see the results!
+Начиная с XS 12.0.16 вы можете найти кнопки "FIRE!" возле настроек. Они позволят выполнить скрипт для текущего подразделения. Не забудьте обновить страницу чтобы увидеть изменения.
 
-More technical: the instance you select an option of a drop-down menu, it is saved. You don't have to manually save or reload the page. Also, if you want to cancel the XioMaintenance function, you can just reload the page without harm. Be careful with changing values while the function is running. Although the chance something is going wrong is low, the values you just set may be used or overwritten, and that's why I would advice against it.
+Более технически: после выбора настроек из выпадающего списка, они сохраняются в локальном хранилище браузера. Вам не нужно дополнительно сохранять или перезагружать страницу. Если вы хотит отменить выполнение "XioMaintenance", просто перезагрузите страницу, это безопасно. Не меняйте настройки во время работы скрипта. Вероятность поломки мала, выбранное значение может быть использовано или перезаписано, поэтому я не рекомендую этого.
 
-Note that no matter which subdivisions are present on the unit list, the XioMaintenance works on all subdivisions in your company which have an option set.
+Важно: не зависимо от того какие подразделения вы видите в списке, "XioMaintenance" будет работать со всеми подразделениями компании для которых есть настройки.
 
 ## XioOverview
 
