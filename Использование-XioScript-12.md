@@ -16,7 +16,7 @@
 
 ## XioOverview
 
-Если у вас компания с сотнями подразделений, то не просто понять какие подразделения и каким образом настроены. На помощь приходит XioOverview: pressing the button on the unit list will direct you to the same page, but with a slash attached to the url. On this page most information in the unit list is removed and replaced with the options you have chosen for that subdivision. Here you can change the options for your subdivision as well. Don't forget: you will not see changes before the XioMaintenance has run!
+Если у вас компания с сотнями подразделений, то не просто понять какие подразделения и каким образом настроены. На помощь приходит XioOverview: после нажатия в списке подразделений появятся настройки доступные на страницах подразделений. Вы можете менять настройки выделяя несколько подразделений. Помните: изменения применятся только после запуска "XioMaintenance"!
 
 You can change options easy and fast by using the click and drag mechanics. Click on a row and drag to lighten up several subdivisions. Now you set all the options of these subdivisions at the same time by setting the options of a single subdivision.  You don't have to worry about the different types of subdivisions: it effects the options the subdivisions have in common. For example, if I change the option of supply for a medical center (supply, salary, holiday, training and equipment), while I have also selected a laboratory (salary, holiday, training, equipment and research), none of the laboratory options will change.
 
