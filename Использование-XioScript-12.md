@@ -24,7 +24,7 @@ You may note that some drop-down boxes are missing for a certain subdivision, ev
 
 You can also find two types of buttons on the XioOverview page: Generate buttons and execution buttons. The execution button are the buttons with or the subdivision id, or the group name of functions (such as "price", "supply", etc.) on them. They both do the same thing as the XioMaintenance button, but now only fire the functions relating to that subdivision (the ids; on the row) or group (on the column). This way if you have just bought a new subdivision, you can change the options of that subdivision and let the XioMaintenance only do his function on that subdivision. Also, if you want to execute only the supply functions of the subdivision, you can press the FIRE!-button next to the supply header.
 
-Every subdivision also has a Generate button. If you just built a new subdivision and quickly let the options for the subdivision appear without having to browse to all the pages, you can use the Generate-button to retrieve the options related to that subdivision. If you are running XS12 for the first time, in general or on a new computer, you can use the Generate All-button to use the generate function on all subdivisions shown on the page.
+У каждого подразделения в списке есть кнопка "Generate". Если вы только что построили новое подразделение и хотите инициировать настройки не ходя по страницам, вы можете использовать кнопку "Generate". Если вы запускаете XS12 первый раз, вообще или на новом компьютере, вы можете использовать кнопку "Generate All" для инициирования настроек для всех подразделений в списке.
 
 ## Импорт и экспорт настроек
 
