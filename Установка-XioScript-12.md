@@ -20,4 +20,4 @@
 
 ## Обновления
 
-XioScript будет обновляться автоматически. Greasymonkey and Tampermonkey both have a default daily check for updates for all installed userscripts. When Greasymonkey updates, the effect is immediately visible, but when Tampermonkey updates, you will have to wait an unknown amount of time before the cache with the old script is updated.
+XioScript будет обновляться автоматически. Greasymonkey и Tampermonkey оба проверяют обновления установленных скриптов каждый день. Когда Greasymonkey обновляет скрипты, эффект виден сразу, а с Tampermonkey вы будете ждать не известное время пока кэш не устареет.
